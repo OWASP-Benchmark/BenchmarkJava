@@ -15,3 +15,6 @@ testfiles/
 tools/Contrast/contrast.jar
 tools/Contrast/contrast.yaml
 tools/Contrast/working/
+
+# HSQLDB files created in the project root when the app or the tests run
+benchmarkDataBase.*

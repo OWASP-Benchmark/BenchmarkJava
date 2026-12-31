@@ -258,7 +258,7 @@ public class DatabaseHelper {
         while (rs.next()) {
             for (int i = 1; i <= numberOfColumns; i++) {
                 String columnValue = rs.getString(i);
-                if (i == 0) {
+                if (i == 1) {
                     resp.add(new XMLMessage(columnValue));
                 } else resp.add(new XMLMessage(",  " + columnValue));
             }
